@@ -1,7 +1,4 @@
 ﻿namespace InventoryManagement.Api.DTOs
 {
-    public class IssueStockItemRequest
-    {
-        public int Quantity { get; set; }
-    }
+    public sealed record IssueStockItemRequest(int Quantity);
 }
